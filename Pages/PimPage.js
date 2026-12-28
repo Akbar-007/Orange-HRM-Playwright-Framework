@@ -9,7 +9,7 @@ class PimPage extends BaseClass {
     this.empIdInput = page.locator('.oxd-input-group').filter({ hasText: 'Employee Id' }).locator('input');
     //employee status dropdown and option
     this.empStatusDropdown = page.locator('.oxd-input-group').filter({ hasText: 'Employment Status' }).locator('.oxd-select-text');
-    this.fullTimeOption = page.getByRole('option', { name: 'Full-Time Contract' });
+   this.fullTimeOption = page.getByRole('option', { name: 'Full-Time Contract', exact: true });
     //Include dropdown
     this.includeDropdown = page.locator('.oxd-input-group').filter({hasText: 'Include'}).locator('.oxd-select-text');
     this.pastEmployeesOption = page.getByRole('option', { name: 'Past Employees Only' });

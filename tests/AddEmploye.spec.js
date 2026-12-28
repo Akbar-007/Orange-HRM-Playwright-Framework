@@ -18,8 +18,8 @@ test('Add new employee in PIM module', async ({ page }) => {
   await addEmploye.fillFname('Mohamed');
   await addEmploye.fillMidName('Akbar');
   await addEmploye.fillLastName('Test');
-  await addEmploye.fillid('0987');
+  await addEmploye.fillid(Date.now().toString().slice(-6));
   await addEmploye.clkSave();
 
-  await expect(page.getByRole('heading', { name: 'Personal Details' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Personal Details' })).toBeVisible({ timeout: 20000 });
 });

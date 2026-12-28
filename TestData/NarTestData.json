@@ -1,0 +1,18 @@
+[
+  {
+    "email": "testuser1@gmail.com",
+    "password": "WrongPassword123"
+  },
+  {
+    "email": "invaliduser1@gmail.com",
+    "password": "Invalid@456"
+  },
+  {
+    "email": "invaliduser2@gmail.com",
+    "password": "WrongPassword123"
+  },
+  {
+    "email": "a.mdakbar2016@gmail.com",
+    "password": "Password@akbar45"
+  }
+]

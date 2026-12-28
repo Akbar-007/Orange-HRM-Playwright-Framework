@@ -1,0 +1,8 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","245","TC_008 Fail with Mocha done()","TC_001 naukri data-driven using excel","2026-12-24","broken","2026-12-24","","","",""
+"","258","TC_007 Fail with expect.fail","TC_001 naukri data-driven using excel","2026-12-24","failed","2026-12-24","","","",""
+"","1532","TC_004 To enter User Details Muzz","TC_001 naukri data-driven using excel","2026-12-24","passed","2026-12-24","","","",""
+"","1246","TC_009 Fail with Mocha timeout","TC_001 naukri data-driven using excel","2026-12-24","broken","2026-12-24","","","",""
+"","1854","TC_004 To enter User Details Kanimozhi","TC_001 naukri data-driven using excel","2026-12-24","passed","2026-12-24","","","",""
+"","2064","TC_004 To enter User Details Irfan","TC_001 naukri data-driven using excel","2026-12-24","passed","2026-12-24","","","",""
+"","2320","TC_004 To enter User Details Akbar","TC_001 naukri data-driven using excel","2026-12-24","passed","2026-12-24","","","",""

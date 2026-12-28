@@ -20,10 +20,11 @@ class LoginPage extends BaseClass {
         await this.clickBtn(this.clikBtn);
         // await this.page.pause();
     }
-    async dashBoardisVisible(){
-       let DashnoardisVisible =await this.expectVisible(this.dashBoard);
-       await console.log(DashnoardisVisible);
-    }
+    async dashBoardisVisible() {
+  const dashboardVisible = await this.expectVisible(this.dashboard);
+  console.log(dashboardVisible);
+  return dashboardVisible;
+}
     
 }
 

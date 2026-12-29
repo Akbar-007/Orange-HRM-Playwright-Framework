@@ -13,6 +13,7 @@
     "@types/node": "^26.6.11",
     "allure-commandline": "^2.46.2",
     "allure-mocha": "^3.16.0",
+    "allure-playwright": "^3.16.0",
     "chai": "^6.3.0",
     "mocha": "^12.0.3",
     "playwright": "^1.66.1"

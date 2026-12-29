@@ -7,7 +7,11 @@ export default defineConfig({
   retries: process.env.CI ? 0 : 1,
   workers: process.env.CI ? 1 : undefined,
   timeout: 60000,
-  reporter: [['list'], ['html', { open: 'never' }]],
+  reporter: [
+    ['list'],
+    ['html', { open: 'never' }],
+    ['allure-playwright', { resultsDir: 'allure-results' }],
+  ],
   use: {
     trace: 'retain-on-failure',
     screenshot: 'only-on-failure',

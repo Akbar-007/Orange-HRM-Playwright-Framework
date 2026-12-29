@@ -17,7 +17,7 @@ class PimPage extends BaseClass {
     this.supervisorNameInput = page.locator('.oxd-input-group').filter({hasText:'Supervisor Name'}).locator('input');
     // Job Title dropdown and option
     this.jobTitleDropdown = page.locator('.oxd-input-group').filter({ hasText: 'Job Title' }).locator('.oxd-select-text');
-    this.jobTitleOption = page.getByRole('option', { name: 'QA Engineer' });
+    this.jobTitleOption = page.getByRole('option', { name: 'QA Engineer', exact: true });
 
     // Sub Unit dropdown and option
     this.subUnitDropdown = page.locator('.oxd-input-group').filter({ hasText: 'Sub Unit' }).locator('.oxd-select-text');
